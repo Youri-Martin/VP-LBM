@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# training output (train_single.py, train_dispersion.py)
+/results/
+
+# figures drawn by publication/plot_*.py
+/publication/figures/
+
+# manuscript
+/publication/*.pdf
+
+# virtual environments
+venv/
+.venv/
+
+# editor settings
+.vscode/
+.DS_Store
