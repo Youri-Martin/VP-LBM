@@ -4,7 +4,7 @@ This repository contains the code and data accompanying the paper
 
 > **A Fully Differentiable Lattice Boltzmann Method for Data-Driven Kinetic Modelling of Collisionless Plasmas**<br>
 > Johannes Martin, Alessandro Gabbana, Gianluca Di Staso, Alessandro Corbetta, Federico Toschi, Herman J.H. Clercx<br>
-> arXiv preprint, 2026. [[arXiv](https://arxiv.org/abs/XXXX.XXXXX)]
+> arXiv:2612.30471, 2026. [[arXiv](https://arxiv.org/abs/2612.30471)]
 
 Code and data for learning the relaxation rates of a multiple-relaxation-time
 lattice Boltzmann model for the Vlasov-Poisson system from particle-in-cell
@@ -60,8 +60,10 @@ If you use this code, please cite
   title         = {A Fully Differentiable Lattice Boltzmann Method for Data-Driven Kinetic Modelling of Collisionless Plasmas},
   author        = {Martin, Johannes and Gabbana, Alessandro and Di Staso, Gianluca and Corbetta, Alessandro and Toschi, Federico and Clercx, Herman J. H.},
   year          = {2026},
-  eprint        = {XXXX.XXXXX},
-  archivePrefix = {arXiv}
+  eprint        = {2612.30471},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.comp-ph},
+  doi           = {10.48550/arXiv.2612.30471}
 }
 ```
 
